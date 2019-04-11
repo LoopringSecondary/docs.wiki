@@ -19,7 +19,7 @@ To understand the overall design for Loopring 3.0, including Ethereum smart cont
 - Use any ERC20 token or Ether as the trading fee to reduce friction（inherited from 2.0)
 - DEX can buy down fee token burn rate (inherited from 2.0)
 - An enhanced version of dual authoring prevent orders/trades from being stolen by a middleman (enhanced on top of 2.0)
-- On current Ethereum mainnet, throughput is about 60 trades/second with on-chain data-availability, and ~350 trades/second without data-availability -- which can be further optimized in the near future.
+- On current Ethereum mainnet, throughput is ~80 trades/second with on-chain data-availability, and ~450 trades/second without data-availability -- which can be further optimized in the near future.
 - A built-in mechanism to force DEX operators to fulfill duties in time (especially for handling deposits and withdrawals)
 - Support DEX operators to stake tokens to "buy" credit
 - Support a "maintenance mode" for DEX operators to upgrade backends within a time window
